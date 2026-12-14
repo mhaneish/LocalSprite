@@ -1,0 +1,26 @@
+{
+  "name": "localsprite",
+  "displayName": "LocalSprite",
+  "description": "Local AI pixel-art generator inside Aseprite (DreamShaper XL Lightning / SDXL / SD 1.5 + Retro Diffusion Cloud) with K-Centroid + Auto-Grid downscaling, Active Aseprite Palette CIELAB locking, GPU precision fallback, configurable Low-RAM / Auto-Free memory modes, 0ms native C++ Models/LoRAs browsing, and 1-click Open Logs.",
+  "version": "1.0.8",
+  "author": {
+    "name": "Dunulex",
+    "email": "dunulex@gmail.com"
+  },
+  "categories": [
+    "Scripts"
+  ],
+  "contributes": {
+    "scripts": [
+      {
+        "path": "./extension.lua"
+      }
+    ]
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Dunulex/localsprite",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Dunulex/localsprite.git"
+  }
+}

@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# LocalSprite runtime / local model files (never commit weights, logs, or API keys)
+*.safetensors
+*.ckpt
+*.onnx
+*.log
+localsprite_log.txt
+settings.json
+rd_api_key.txt
